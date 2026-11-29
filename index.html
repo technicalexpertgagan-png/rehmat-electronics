@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0753c7">
+<title>Rahamat Electronics</title>
+<style>
+:root{--blue:#0753c7;--navy:#06317e;--ink:#111827;--muted:#64748b;--bg:#f5f8ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,"Noto Sans Gurmukhi",sans-serif;color:var(--ink);padding-bottom:86px}
+.top{background:linear-gradient(120deg,#0753c7,#062b78);color:#fff;padding:16px 16px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 5px 18px #0b367c35}
+.menu,.headbtn{border:0;background:transparent;color:white;font-size:26px;padding:4px;cursor:pointer}.brand{flex:1;text-align:center;display:flex;justify-content:center;align-items:center;gap:9px}.logo{font-size:32px;background:#fff;color:#0753c7;border-radius:12px;width:46px;height:46px;display:grid;place-items:center}.brand h1{font-size:20px;line-height:1.1;margin:0;font-weight:800}.brand small{display:block;font-size:12px;margin-top:4px;font-weight:500}
+main{max-width:900px;margin:auto;padding:14px}
+.banner{min-height:154px;border-radius:18px;padding:20px;color:white;display:flex;align-items:center;gap:8px;overflow:hidden;position:relative;background:linear-gradient(110deg,#2520a4 0%,#245de1 52%,#8b39d6 100%);box-shadow:0 5px 15px #263e9d20}
+.banner:after{content:"";position:absolute;width:180px;height:220px;right:0;top:-35px;background:linear-gradient(120deg,transparent,#ffffff16);transform:rotate(20deg)}
+.bannertext{position:relative;z-index:1;max-width:57%}.banner h2{font-size:26px;line-height:1.05;margin:0 0 12px}.banner p{font-size:14px;line-height:1.5;margin:0}.products-art{flex:1;display:flex;justify-content:space-around;align-items:center;font-size:39px;filter:drop-shadow(0 5px 4px #1114)}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:16px}.tile{min-height:112px;border:1px solid #ffffffa8;border-radius:17px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:10px 4px;text-align:center;font-weight:700;font-size:13px;box-shadow:0 3px 10px #152c4c0a;cursor:pointer}.tile .ico{font-size:31px;line-height:1}.mint{background:linear-gradient(140deg,#ddfff0,#c9f6e4);color:#079447}.sky{background:linear-gradient(140deg,#e7f2ff,#dceaff);color:#1764ce}.lilac{background:linear-gradient(140deg,#f0e8ff,#e7ddff);color:#7a35cf}.peach{background:linear-gradient(140deg,#fff4e5,#ffecd3);color:#db7800}.pink{background:linear-gradient(140deg,#ffedf5,#ffe1ef);color:#df3184}.cyan{background:linear-gradient(140deg,#e1fbff,#d1f5fa);color:#078e9d}.yellow{background:linear-gradient(140deg,#fff8df,#fff0c6);color:#cc9700}.blue{background:linear-gradient(140deg,#e3f4ff,#d6edff);color:#0875c9}.slate{background:linear-gradient(140deg,#eff3fa,#e3eaf6);color:#53657f}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}.stat{border-radius:17px;padding:13px 10px;display:flex;align-items:center;gap:8px;min-width:0;box-shadow:0 3px 12px #152c4c08}.stat .ico{font-size:26px}.stat span{display:block;font-size:12px;color:#374151;white-space:nowrap}.stat strong{display:block;font-size:18px;margin-top:4px;white-space:nowrap}.quick{margin-top:18px;background:#fff;border:1px solid #e5eaf5;border-radius:20px;padding:15px;box-shadow:0 4px 16px #17255408}.quickhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.quickhead h3{font-size:19px;margin:0}.quickhead button{border:0;background:none;color:#0753c7;font-weight:700;font-size:14px}.quickgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.quickbtn{border:1px solid #e7edf7;background:#fff;border-radius:16px;padding:14px 5px;box-shadow:0 3px 8px #152c4c0a;font-size:12px;font-weight:700;cursor:pointer}.quickbtn .ico{display:block;font-size:28px;margin-bottom:8px}.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e1e7f0;display:grid;grid-template-columns:repeat(5,1fr);padding:9px 4px max(9px,env(safe-area-inset-bottom));z-index:5;box-shadow:0 -5px 18px #152c4c0b}.bottom button{background:none;border:0;color:#454b55;font-size:11px;display:flex;align-items:center;flex-direction:column;gap:4px;cursor:pointer}.bottom .ico{font-size:24px}.bottom button.active{color:#0753c7;font-weight:800}.toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#14233b;color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;box-shadow:0 8px 25px #0003;transition:.2s;z-index:10;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:500px){main{padding:11px}.top{padding:13px 10px}.brand h1{font-size:17px}.brand small{font-size:11px}.banner{min-height:142px;padding:16px}.banner h2{font-size:23px}.banner p{font-size:12px}.products-art{font-size:30px}.grid{gap:7px}.tile{min-height:94px;font-size:11px;border-radius:14px}.tile .ico{font-size:27px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.stat strong{font-size:17px}.quick{padding:12px}.quickgrid{gap:7px}.quickbtn{font-size:10px}.quickbtn .ico{font-size:24px}}
+@media(min-width:700px){.banner{min-height:190px}.banner h2{font-size:34px}.banner p{font-size:17px}.tile{font-size:16px;min-height:130px}.tile .ico{font-size:38px}}
+</style>
+</head>
+<body>
+<header class="top">
+<button class="menu" aria-label="Menu" onclick="showMessage('Menu')">☰</button>
+<div class="brand"><div class="logo">▣</div><div><h1 style="font-size:26px;letter-spacing:1px">REHMAT</h1><small style="font-size:14px">Electronics</small></div></div>
+<button class="headbtn" aria-label="Notifications" onclick="showMessage('Notifications')">♧</button>
+<button class="headbtn" aria-label="Profile" onclick="showMessage('Profile')">☻</button>
+</header>
+<main>
+<section class="banner">
+<div class="bannertext"><h2>Mobile<br>Accessories</h2><p>Charger · Cable · Earbuds<br>Watch · Covers &amp; More</p></div>
+<div class="products-art" aria-hidden="true"><span>🔌</span><span>🎧</span><span>⌚</span><span>📱</span></div>
+</section>
+<section class="grid" aria-label="Main actions">
+<button class="tile mint" onclick="showMessage('New Bill')"><span class="ico">🛒</span>New Bill</button>
+<button class="tile sky" onclick="showBarcodeScanner()"><span class="ico">▥</span>Scan Barcode</button>
+<button class="tile lilac" onclick="showMessage('Products')"><span class="ico">📦</span>Products</button>
+<button class="tile peach" onclick="showMessage('Stock')"><span class="ico">🗃️</span>Stock</button>
+<button class="tile pink" onclick="showMessage('Customers')"><span class="ico">👥</span>Customers</button>
+<button class="tile cyan" onclick="showMessage('Credit (Udhar)')"><span class="ico">📒</span>Credit (Udhar)</button>
+<button class="tile yellow" onclick="showMessage('Purchase')"><span class="ico">🔁</span>Purchase</button>
+<button class="tile lilac" onclick="showMessage('Reports')"><span class="ico">📊</span>Reports</button>
+<button class="tile blue" onclick="showMessage('Profit & Loss')"><span class="ico">₹</span>Profit &amp; Loss</button>
+<button class="tile slate" onclick="showMessage('Categories')"><span class="ico">▦</span>Categories</button>
+</section>
+<section class="stats">
+<div class="stat mint"><div class="ico">🛒</div><div><span>Today Sales</span><strong>₹ 0</strong></div></div>
+<div class="stat sky"><div class="ico">📦</div><div><span>Total Stock</span><strong>0 Items</strong></div></div>
+<div class="stat peach"><div class="ico">👥</div><div><span>Customers</span><strong>0</strong></div></div>
+<div class="stat lilac"><div class="ico">📈</div><div><span>Monthly Profit</span><strong>₹ 0</strong></div></div>
+</section>
+<section class="quick">
+<div class="quickhead"><h3>Quick Actions</h3><button onclick="showMessage('All quick actions')">View All →</button></div>
+<div class="quickgrid">
+<button class="quickbtn" onclick="showMessage('Barcode Print')"><span class="ico">▦</span>Barcode Print</button>
+<button class="quickbtn" onclick="showMessage('Print Bill')"><span class="ico">🖨️</span>Print Bill</button>
+<button class="quickbtn" onclick="showMessage('WhatsApp Bill')"><span class="ico">🟢</span>WhatsApp Bill</button>
+<button class="quickbtn" onclick="showMessage('Add Offer')"><span class="ico">🏷️</span>Add Offer</button>
+</div>
+</section>
+</main>
+<nav class="bottom" aria-label="Bottom navigation">
+<button class="active" onclick="setTab(this,'Home')"><span class="ico">⌂</span>Home</button>
+<button onclick="setTab(this,'Billing')"><span class="ico">🛒</span>Billing</button>
+<button onclick="setTab(this,'Products')"><span class="ico">⬡</span>Products</button>
+<button onclick="setTab(this,'Customers')"><span class="ico">♧</span>Customers</button>
+<button onclick="setTab(this,'Reports')"><span class="ico">▥</span>Reports</button>
+</nav>
+<div class="toast" id="toast" role="status"></div>
+<input id="scannerResult" type="hidden">
+<div id="scannerModal" style="display:none;position:fixed;inset:0;background:#101827ed;z-index:50;padding:18px;color:white;overflow:auto">
+ <div style="display:flex;justify-content:space-between;align-items:center"><h2>Scan Barcode</h2><button onclick="stopBarcodeScan()" style="font-size:22px;border:0;border-radius:10px;padding:8px 14px">✕</button></div>
+ <p id="scannerStatus">Point the camera at a barcode.</p>
+ <div style="display:flex;gap:8px;margin-bottom:10px"><button onclick="startBarcodeScan(scannerTarget)" style="border:0;border-radius:10px;background:#2563eb;color:white;padding:10px 14px;font-weight:bold">Start camera</button><button onclick="switchCamera()" style="border:0;border-radius:10px;background:#e2e8f0;color:#111827;padding:10px 14px">Switch camera</button></div>
+ <video id="scannerVideo" playsinline autoplay muted style="width:100%;max-height:55vh;background:#000;border-radius:16px;object-fit:cover"></video>
+ <p style="font-size:13px;color:#dbeafe">Camera needs this page to be opened on HTTPS or inside an app with camera permission. If scanning is unsupported, type the barcode in the field.</p>
+</div>
+<script>
+let toastTimer;
+function showMessage(message){const t=document.getElementById('toast');t.textContent=message+' — demo preview';t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2200)}
+function setTab(button,name){document.querySelectorAll('.bottom button').forEach(b=>b.classList.remove('active'));button.classList.add('active');if(name!=='Home')showMessage(name)}
+let scannerStream=null,scannerActive=false,scannerTarget='scannerResult',scannerDetector=null,scannerFacing='environment',scannerLibReady=false;
+async function startBarcodeScan(targetId){
+ if(targetId)scannerTarget=targetId;
+ const modal=document.getElementById('scannerModal'), status=document.getElementById('scannerStatus'), video=document.getElementById('scannerVideo');
+ modal.style.display='block';status.textContent='Starting camera…';
+ if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){status.textContent='Camera needs HTTPS or an installed app with camera permission. You can type the barcode manually.';return;}
+ try{
+   stopCameraOnly();
+   scannerStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:scannerFacing},width:{ideal:1280},height:{ideal:720}},audio:false});
+   video.srcObject=scannerStream;await video.play();
+   if('BarcodeDetector' in window){
+     try{scannerDetector=new BarcodeDetector({formats:['ean_13','ean_8','upc_a','upc_e','code_128','code_39','itf','qr_code']});scannerActive=true;status.textContent='Camera on — point at the barcode.';scanFrame();return;}catch(e){}
+   }
+   status.textContent='Camera on, but this browser has no built-in barcode reader. Loading compatible scanner…';
+   await loadScannerLibrary();
+   if(window.ZXing && window.ZXing.BrowserMultiFormatReader){
+     scannerActive=true;status.textContent='Camera on — point at the barcode.';
+     const reader=new window.ZXing.BrowserMultiFormatReader();
+     reader.decodeFromVideoElement(video,(result,err)=>{if(result&&scannerActive){const value=result.getText();const target=document.getElementById(scannerTarget);if(target){target.value=value;target.dispatchEvent(new Event('input',{bubbles:true}));}status.textContent='Scanned: '+value;stopCameraOnly();setTimeout(()=>{document.getElementById('scannerModal').style.display='none';showMessage('Barcode scanned');},650);}});
+     window.__rehmatZXReader=reader;return;
+   }
+   status.textContent='Camera is on, but automatic scanning is not supported in this browser. Type the barcode manually.';
+ }catch(err){status.textContent='Camera could not start. Check permission and open this page over HTTPS. You can type the barcode manually.';stopCameraOnly();}
+}
+function loadScannerLibrary(){return new Promise((resolve,reject)=>{if(window.ZXing){resolve();return;}const s=document.createElement('script');s.src='https://unpkg.com/@zxing/library@0.21.3/umd/index.min.js';s.onload=resolve;s.onerror=reject;document.head.appendChild(s);});}
+async function switchCamera(){scannerFacing=scannerFacing==='environment'?'user':'environment';if(scannerTarget)await startBarcodeScan(scannerTarget);}
+
+async function scanFrame(){
+ if(!scannerActive)return;
+ const video=document.getElementById('scannerVideo'),status=document.getElementById('scannerStatus');
+ try{
+  if(video.readyState>=2){const codes=await scannerDetector.detect(video);if(codes.length&&codes[0].rawValue){const value=codes[0].rawValue;const target=document.getElementById(scannerTarget);if(target){target.value=value;target.dispatchEvent(new Event('input',{bubbles:true}));}status.textContent='Scanned: '+value;stopCameraOnly();setTimeout(()=>{document.getElementById('scannerModal').style.display='none';showMessage('Barcode scanned');},650);return;}}
+ }catch(e){}
+ if(scannerActive)requestAnimationFrame(scanFrame);
+}
+function stopCameraOnly(){scannerActive=false;if(scannerStream){scannerStream.getTracks().forEach(t=>t.stop());scannerStream=null;}const v=document.getElementById('scannerVideo');if(v)v.srcObject=null;}
+function stopBarcodeScan(){stopCameraOnly();try{if(window.__rehmatZXReader){window.__rehmatZXReader.reset();window.__rehmatZXReader=null;}}catch(e){}document.getElementById('scannerModal').style.display='none';}
+
+function showBarcodeScanner(){scannerTarget='scannerResult';document.getElementById('scannerModal').style.display='block';document.getElementById('scannerStatus').textContent='Start camera and point it at a barcode.';}
+
+</script>
+</body>
+</html>
